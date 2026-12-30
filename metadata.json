@@ -1,0 +1,6 @@
+{
+  "name": "Uni",
+  "description": "Verified university student social platform connecting students through campus communities, shared interests, academics, friendships, dating (18+), and campus life.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Uni</string>
+    <string name="brand_wordmark">UNI</string>
+    <string name="brand_tagline">Your campus. Your people. Your world.</string>
+    <string name="action_get_started">Get Started</string>
+    <string name="action_sign_in">Sign In</string>
+    <string name="action_preview_campus">Explore Campus Preview</string>
+    <string name="tab_home">Home</string>
+    <string name="tab_discover">Discover</string>
+    <string name="tab_communities">Communities</string>
+    <string name="tab_messages">Messages</string>
+    <string name="tab_profile">Profile</string>
+</resources>
